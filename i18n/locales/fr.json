@@ -7,7 +7,7 @@
   "hero": {
     "kicker": "Développeur logiciel",
     "title": "Bonjour, je suis Etienne Portron",
-    "subtitle": "Diplômé du Master en Informatique Intelligent System and Application à Tours.",
+    "subtitle": "Diplômé du Master en Informatique « Intelligent System and Application » à Tours.",
     "description": "Je me décris comme une personne persévérante et extrêmement motivée. La collaboration et l'entraide sont des valeurs qui me tiennent à cœur."
   },
   "buttons": {
@@ -18,27 +18,27 @@
     "title": "Contact"
   },
   "about": {
-    "title": "Qui suis je ?",
-    "intro": "Je m'appelle Etienne, j'ai 24 ans, et je suis un passionné de programmation et d'algorithme.",
+    "title": "Qui suis-je ?",
+    "intro": "Je m'appelle Etienne, j'ai 24 ans et je suis passionné de programmation et d'algorithmique.",
     "journey_title": "Mon parcours",
-    "journey_text": "Diplômé à l'université de Poitiers. J'y ai obtenu ma licence en informatique en 2024 avant de partir à Tours pour le nouveau Master Intelligent System and Application (ISA). Ce dernier est actuellement en cours d'obtention.",
+    "journey_text": "Après une licence en informatique obtenue à l'université de Poitiers en 2024, je suis parti à Tours suivre le nouveau Master Intelligent System and Application (ISA), dont je suis aujourd'hui diplômé.",
     "blog_title": "Pourquoi ce blog ?",
-    "blog_text": "J'utilise ce blog pour publier mes activités externes en lien avec la tech. Vous pourrez retrouver mes collaborations sur Youtube, mes explorations techniques ainsi que mes différents projets externes. Par défaut, le contenu de ce site est publié sous la licence Creative Commons CC BY license",
-    "skills_title": "Compétences Techniques",
-    "skills_languages": "Langage de programmation : Java, Python, Rust, JavaScript/TypeScript, C, C#",
+    "blog_text": "J'utilise ce blog pour publier mes activités personnelles en lien avec la tech. Vous pourrez y retrouver mes collaborations sur YouTube, mes explorations techniques et mes différents projets. Par défaut, le contenu de ce site est publié sous la",
+    "skills_title": "Compétences techniques",
+    "skills_languages": "Langages de programmation : Java, Python, Rust, JavaScript/TypeScript, C, C#",
     "skills_frameworks": "Frameworks et outils : Nuxt.js, Spring Boot, Git / GitHub / GitLab",
     "career_title": "Parcours professionnel",
-    "career_1": "Ingénieur Logiciel - Capgemini (Septembre 2026 - présent)",
-    "career_2": "Stage - EDF (Février-Juillet 2026) - Développeur 3D CAO, contribution à l'outillage interne.",
-    "career_3": "Stage - CGI France pour la MGEN (Avril-Août 2025) - Développement et maintenance d'outils internes avec SpringBoot et GitLab.",
-    "career_4": "Stage - Mutuelle de Poitiers (Avril-Juillet 2024) - Évolution d'un outil interne d'entreprise avec SpringBoot et VueJS.",
-    "career_5": "Emploi saisonnier - Mutuelle de Poitiers (Étés 2021-2023) - Support technique et gestion de micro-réseau.",
+    "career_1": "Ingénieur logiciel - Capgemini (septembre 2026 - présent)",
+    "career_2": "Stage - EDF (février-juillet 2026) - Développeur 3D CAO, contribution à l'outillage interne.",
+    "career_3": "Stage - CGI France pour la MGEN (avril-août 2025) - Développement et maintenance d'outils internes avec Spring Boot et GitLab.",
+    "career_4": "Stage - Mutuelle de Poitiers (avril-juillet 2024) - Évolution d'un outil interne d'entreprise avec Spring Boot et Vue.js.",
+    "career_5": "Emploi saisonnier - Mutuelle de Poitiers (étés 2021-2023) - Support technique et gestion de micro-réseau.",
     "other_title": "Autres informations",
-    "other_text": "Ce blog reflète mes activités personnelles et explorations techniques. Mes opinions sont les miennes et ne reflètent pas nécessairement celles de mes employeurs ou affiliations. Je suis ouvert à la collaboration et aux discussions sur des sujets liés à la technologie, n'hésitez pas à me contacter via les réseaux sociaux ou par email.",
-    "nuxt": "L'intégralité du site a été conçue avec Nuxt 4"
+    "other_text": "Ce blog reflète mes activités personnelles et mes explorations techniques. Mes opinions sont les miennes et ne reflètent pas nécessairement celles de mes employeurs ou affiliations. Je suis ouvert à la collaboration et aux discussions sur des sujets liés à la technologie : n'hésitez pas à me contacter via les réseaux sociaux ou par email.",
+    "nuxt": "L'intégralité du site a été conçue avec Nuxt 4."
   },
   "projects": {
-    "title": "Mes Projets",
+    "title": "Mes projets",
     "subtitle": "Découvrez mes réalisations",
     "no_projects": "Aucun projet publié pour le moment. Revenez bientôt !",
     "back": "Retour aux projets",
@@ -47,13 +47,13 @@
   },
   "seo": {
     "home_title": "Accueil",
-    "home_description": "Portfolio et blog d Etienne Portron : projets, parcours et contenus tech.",
-    "about_title": "A propos",
-    "about_description": "Decouvrez le parcours, les competences et l experience d Etienne Portron.",
+    "home_description": "Portfolio et blog d'Etienne Portron : projets, parcours et contenus tech.",
+    "about_title": "À propos",
+    "about_description": "Découvrez le parcours, les compétences et l'expérience d'Etienne Portron.",
     "projects_title": "Projets",
-    "projects_description": "Explorez les projets publies par Etienne Portron.",
-    "project_detail_description": "Details du projet {title} publie sur le portfolio/blog d Etienne Portron.",
+    "projects_description": "Explorez les projets publiés par Etienne Portron.",
+    "project_detail_description": "Détails du projet {title} publié sur le portfolio/blog d'Etienne Portron.",
     "project_not_found_title": "Projet introuvable",
-    "project_not_found_description": "Le projet demande est introuvable sur le portfolio/blog."
+    "project_not_found_description": "Le projet demandé est introuvable sur le portfolio/blog."
   }
 }

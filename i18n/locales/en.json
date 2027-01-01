@@ -7,8 +7,8 @@
   "hero": {
     "kicker": "Software Developer",
     "title": "Hello, I'm Etienne Portron",
-    "subtitle": "Graduated with a Master's in Intelligent System and Application in Tours.",
-    "description": "I describe myself as a determined and highly motivated person. Collaboration and mutual support are values that matter to me."
+    "subtitle": "I hold a Master's degree in Computer Science (Intelligent System and Application) from Tours.",
+    "description": "I describe myself as a persistent and highly motivated person. Collaboration and mutual support are values that matter to me."
   },
   "buttons": {
     "projects": "See my projects",
@@ -21,21 +21,21 @@
     "title": "Who am I?",
     "intro": "My name is Etienne, I'm 24 years old, and I'm passionate about programming and algorithms.",
     "journey_title": "My Journey",
-    "journey_text": "Graduated from the University of Poitiers. I obtained my degree in computer science in 2024 before going to Tours for the new Master's in Intelligent System and Application (ISA). I'm currently pursuing this degree.",
+    "journey_text": "After earning my Bachelor's degree in Computer Science from the University of Poitiers in 2024, I moved to Tours to join the new Master's program in Intelligent System and Application (ISA), which I have now completed.",
     "blog_title": "Why this blog?",
-    "blog_text": "I use this blog to share my external activities related to technology. You'll find my YouTube collaborations, technical explorations, and various external projects. By default, the content on this site is published under the Creative Commons CC BY license",
+    "blog_text": "I use this blog to share my tech-related side activities. You'll find my YouTube collaborations, technical explorations, and various personal projects. By default, the content on this site is published under the",
     "skills_title": "Technical Skills",
-    "skills_languages": "Programming Languages: Java, Python, Rust, JavaScript/TypeScript, C, C#",
-    "skills_frameworks": "Frameworks and Tools: Nuxt.js, Spring Boot, Git / GitHub / GitLab",
+    "skills_languages": "Programming languages: Java, Python, Rust, JavaScript/TypeScript, C, C#",
+    "skills_frameworks": "Frameworks and tools: Nuxt.js, Spring Boot, Git / GitHub / GitLab",
     "career_title": "Professional Experience",
     "career_1": "Software Engineer - Capgemini (September 2026 - present)",
-    "career_2": "Internship - EDF (February-July 2026) - 3D CAD developer, contributions to internal tooling.",
-    "career_3": "Internship - CGI France for MGEN (April-August 2025) - Development and maintenance of internal tools with SpringBoot and GitLab.",
-    "career_4": "Internship - Mutuelle de Poitiers (April-July 2024) - Evolution of an internal business tool with SpringBoot and VueJS.",
-    "career_5": "Seasonal Employment - Mutuelle de Poitiers (Summers 2021-2023) - Technical support and micro-network management.",
+    "career_2": "Internship - EDF (February-July 2026) - 3D CAD developer, contributing to internal tooling.",
+    "career_3": "Internship - CGI France for MGEN (April-August 2025) - Development and maintenance of internal tools with Spring Boot and GitLab.",
+    "career_4": "Internship - Mutuelle de Poitiers (April-July 2024) - Enhancements to an internal business tool with Spring Boot and Vue.js.",
+    "career_5": "Seasonal job - Mutuelle de Poitiers (summers 2021-2023) - Technical support and small network management.",
     "other_title": "Other Information",
-    "other_text": "This blog reflects my personal activities and technical explorations. My opinions are my own and do not necessarily reflect those of my employers or affiliations. I am open to collaboration and discussions on technology-related topics, so feel free to contact me via social networks or email.",
-    "nuxt": "The entire site was built with Nuxt 4"
+    "other_text": "This blog reflects my personal activities and technical explorations. My opinions are my own and do not necessarily reflect those of my employers or affiliations. I'm open to collaboration and discussions on technology-related topics, so feel free to contact me via social media or email.",
+    "nuxt": "The entire site was built with Nuxt 4."
   },
   "projects": {
     "title": "My Projects",
@@ -47,12 +47,12 @@
   },
   "seo": {
     "home_title": "Home",
-    "home_description": "Etienne Portron portfolio and blog: projects, background, and tech content.",
+    "home_description": "Etienne Portron's portfolio and blog: projects, background, and tech content.",
     "about_title": "About",
-    "about_description": "Learn about Etienne Portron background, skills, and experience.",
+    "about_description": "Learn about Etienne Portron's background, skills, and experience.",
     "projects_title": "Projects",
     "projects_description": "Browse projects published by Etienne Portron.",
-    "project_detail_description": "Details about the project {title} published on Etienne Portron portfolio/blog.",
+    "project_detail_description": "Details about the project {title} published on Etienne Portron's portfolio/blog.",
     "project_not_found_title": "Project not found",
     "project_not_found_description": "The requested project could not be found on the portfolio/blog."
   }
